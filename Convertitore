@@ -1,0 +1,75 @@
+<meta charset="UTF-8">
+    <title>Convertitore Valute in Euro</title>
+</head>
+<body>
+
+    <h2>Convertitore Valute in Euro</h2>
+    <p id="data"></p>
+
+    Divisa: <select id="divisa"></select><br><br>
+    Quantità: <input type="number" id="quantita" value="1"><br><br>
+    <button onclick="converti()">Converti</button>
+
+    <p id="risultato"></p>
+
+    <script type="text/xml" id="datiXml">
+        <valute>
+            <data>2026-12-09</data>
+            <valuta codice="USD" tasso="1.0880"/>
+            <valuta codice="JPY" tasso="175.38"/>
+            <valuta codice="CZK" tasso="24.453"/>
+            <valuta codice="DKK" tasso="7.4742"/>
+            <valuta codice="GBP" tasso="0.83390"/>
+            <valuta codice="HUF" tasso="368.08"/>
+            <valuta codice="PLN" tasso="4.4498"/>
+            <valuta codice="RON" tasso="5.3490"/>
+            <valuta codice="SEK" tasso="11.2430"/>
+            <valuta codice="CHF" tasso="0.9303"/>
+            <valuta codice="ISK" tasso="136.80"/>
+            <valuta codice="NOK" tasso="10.7030"/>
+            <valuta codice="TRY" tasso="55.5669"/>
+            <valuta codice="AUD" tasso="1.6507"/>
+            <valuta codice="BRL" tasso="6.1893"/>
+            <valuta codice="CAD" tasso="1.5491"/>
+            <valuta codice="CNY" tasso="7.2617"/>
+            <valuta codice="HKD" tasso="8.5164"/>
+            <valuta codice="IDR" tasso="19992.38"/>
+            <valuta codice="ILS" tasso="3.5650"/>
+            <valuta codice="INR" tasso="100.6385"/>
+            <valuta codice="KRW" tasso="1435.52"/>
+            <valuta codice="MXN" tasso="21.5384"/>
+            <valuta codice="MYR" tasso="4.4972"/>
+            <valuta codice="NZD" tasso="2.0037"/>
+            <valuta codice="PHP" tasso="69.807"/>
+            <valuta codice="SGD" tasso="1.4064"/>
+            <valuta codice="THB" tasso="36.861"/>
+            <valuta codice="ZAR" tasso="18.9299"/>
+        </valute>
+    </script>
+
+    <script>
+        var testoXml = document.getElementById("datiXml").innerHTML;
+        var xml = new DOMParser().parseFromString(testoXml, "text/xml");
+
+        var data = xml.getElementsByTagName("data")[0].textContent;
+        document.getElementById("data").innerHTML = "Data: " + data;
+
+        var lista = xml.getElementsByTagName("valuta");
+        for (var i = 0; i < lista.length; i++) {
+            var codice = lista[i].getAttribute("codice");
+            var tasso = lista[i].getAttribute("tasso");
+            document.getElementById("divisa").innerHTML += "<option value='" + tasso + "'>" + codice + "</option>";
+        }
+
+        function converti() {
+            var quantita = document.getElementById("quantita").value;
+            var tasso = document.getElementById("divisa").value;
+            var euro = quantita / tasso;
+            document.getElementById("risultato").innerHTML = "Controvalore: " + euro.toFixed(2) + " €";
+        }
+    </script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="it">
+<head>
