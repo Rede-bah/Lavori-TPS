@@ -1,0 +1,114 @@
+{
+  "statistiche": [
+    {
+      "paese": "Italia",
+      "anno": 2020,
+      "categoria": "Operai",
+      "target": "Nativi italiani",
+      "fasciaEta": "25-44",
+      "stipendioNetto": 1450,
+      "spesaAlimentare": 350,
+      "affitto": 550,
+      "trasporti": 100
+    },
+    {
+      "paese": "Italia",
+      "anno": 2025,
+      "categoria": "Operai",
+      "target": "Nativi italiani",
+      "fasciaEta": "25-44",
+      "stipendioNetto": 1650,
+      "spesaAlimentare": 450,
+      "affitto": 700,
+      "trasporti": 130
+    },
+    {
+      "paese": "Italia",
+      "anno": 2020,
+      "categoria": "Impiegati",
+      "target": "Nativi italiani",
+      "fasciaEta": "25-44",
+      "stipendioNetto": 1750,
+      "spesaAlimentare": 350,
+      "affitto": 600,
+      "trasporti": 100
+    },
+    {
+      "paese": "Italia",
+      "anno": 2025,
+      "categoria": "Impiegati",
+      "target": "Nativi italiani",
+      "fasciaEta": "25-44",
+      "stipendioNetto": 1950,
+      "spesaAlimentare": 450,
+      "affitto": 750,
+      "trasporti": 130
+    },
+    {
+      "paese": "Italia",
+      "anno": 2020,
+      "categoria": "Dirigenti",
+      "target": "Nativi italiani",
+      "fasciaEta": "45-64",
+      "stipendioNetto": 3500,
+      "spesaAlimentare": 400,
+      "affitto": 800,
+      "trasporti": 150
+    },
+    {
+      "paese": "Italia",
+      "anno": 2025,
+      "categoria": "Dirigenti",
+      "target": "Nativi italiani",
+      "fasciaEta": "45-64",
+      "stipendioNetto": 3900,
+      "spesaAlimentare": 500,
+      "affitto": 950,
+      "trasporti": 180
+    },
+    {
+      "paese": "Italia",
+      "anno": 2025,
+      "categoria": "Operai",
+      "target": "Seconda generazione",
+      "fasciaEta": "25-44",
+      "stipendioNetto": 1550,
+      "spesaAlimentare": 450,
+      "affitto": 700,
+      "trasporti": 130
+    },
+    {
+      "paese": "Francia",
+      "anno": 2025,
+      "categoria": "Operai",
+      "target": "Nativi italiani",
+      "fasciaEta": "25-44",
+      "stipendioNetto": 1900,
+      "spesaAlimentare": 420,
+      "affitto": 800,
+      "trasporti": 100
+    },
+    {
+      "paese": "Germania",
+      "anno": 2025,
+      "categoria": "Operai",
+      "target": "Nativi italiani",
+      "fasciaEta": "25-44",
+      "stipendioNetto": 2100,
+      "spesaAlimentare": 400,
+      "affitto": 850,
+      "trasporti": 110
+    },
+    {
+      "paese": "Spagna",
+      "anno": 2025,
+      "categoria": "Operai",
+      "target": "Nativi italiani",
+      "fasciaEta": "25-44",
+      "stipendioNetto": 1500,
+      "spesaAlimentare": 380,
+      "affitto": 650,
+      "trasporti": 90
+    }
+  ]
+}
