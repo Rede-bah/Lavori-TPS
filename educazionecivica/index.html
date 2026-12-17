@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisi del potere d'acquisto</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Società dei consumi e potere d'acquisto</h1>
+        <p>Analisi economica e confronto europeo</p>
+    </header>
+
+    <main>
+        <section class="filtri">
+            <h2>Filtra i dati</h2>
+
+            <label>Paese</label>
+            <select id="paese" onchange="aggiorna()">
+                <option value="Tutti">Tutti</option>
+                <option value="Italia">Italia</option>
+                <option value="Francia">Francia</option>
+                <option value="Germania">Germania</option>
+                <option value="Spagna">Spagna</option>
+            </select>
+
+            <label>Categoria lavorativa</label>
+            <select id="categoria" onchange="aggiorna()">
+                <option value="Tutte">Tutte</option>
+                <option value="Operai">Operai</option>
+                <option value="Impiegati">Impiegati</option>
+                <option value="Dirigenti">Dirigenti</option>
+            </select>
+
+            <label>Target</label>
+            <select id="target" onchange="aggiorna()">
+                <option value="Tutti">Tutti</option>
+                <option value="Nativi italiani">Nativi italiani</option>
+                <option value="Seconda generazione">Seconda generazione</option>
+            </select>
+
+            <label>Indicatore economico</label>
+            <select id="indicatore" onchange="aggiorna()">
+                <option value="stipendioNetto">Stipendio netto</option>
+                <option value="spesaAlimentare">Spesa alimentare</option>
+                <option value="affitto">Affitto</option>
+                <option value="trasporti">Trasporti</option>
+            </select>
+        </section>
+
+        <section>
+            <h2>Risultati della ricerca</h2>
+            <div class="tabella-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Paese</th>
+                            <th>Anno</th>
+                            <th>Categoria</th>
+                            <th>Target</th>
+                            <th>Stipendio netto</th>
+                            <th>Spesa alimentare</th>
+                            <th>Affitto</th>
+                            <th>Trasporti</th>
+                        </tr>
+                    </thead>
+                    <tbody id="risultati"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Grafico statistico</h2>
+            <canvas id="grafico"></canvas>
+        </section>
+
+        <section>
+            <h2>Potere d'acquisto residuo</h2>
+            <p>
+                Stipendio netto meno spesa alimentare,
+                affitto e trasporti.
+            </p>
+            <div id="residuo"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Progetto di analisi socioeconomica</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
